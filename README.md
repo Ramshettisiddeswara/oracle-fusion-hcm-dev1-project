@@ -32,3 +32,5 @@ The video uses actual reviewed screenshots, with generated presentation cards be
 The accepted HDL example is **already applied**. Do not resubmit it merely to replay the demonstration. Its keys and metadata target this existing synthetic worker; it is not a general-purpose hire template.
 
 Termination requires an authorized administrator to assess the missing submitting-account approval prerequisite. Reconcile the failed transaction and obtain appropriate authorization before any retry. The evidence does not certify termination or automatic security-role grants.
+
+Initial private publication verified at commit [`e365361`](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/commit/e365361fd0387d7f89e04f6869f9561ccc333753). See [publication receipt](github-publication.json). The refreshed project package includes that receipt; the Word and video are unchanged.

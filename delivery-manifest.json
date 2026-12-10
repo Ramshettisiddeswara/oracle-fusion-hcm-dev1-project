@@ -2,14 +2,14 @@
   "schema_version": 1,
   "delivery_date": "2026-12-10",
   "project_folder": "oracle-fusion-hcm-dev1-project",
-  "archive_file_count": 110,
+  "archive_file_count": 112,
   "archive_crc": "passed",
   "private_data_and_local_encoder_included": false,
   "artifacts": [
     {
       "file": "HCM_DEV1_Project_20261210.zip",
-      "bytes": 15828825,
-      "sha256": "16a38280c639298b10857199b50fdb28f87dd632c5733c464c2216e6e1cfcd97"
+      "bytes": 15871807,
+      "sha256": "e381bfbe29d9bebd33737f834273751ed775c5a60e2e377ab0cac903d63216c6"
     },
     {
       "file": "HCM_DEV1_Project_Step_by_Step.docx",
@@ -43,14 +43,20 @@
     },
     {
       "file": "execution-summary.json",
-      "bytes": 5527,
-      "sha256": "2ab6abb1f4f05a1603ea6990b26e1d8198e3c3b611849fb449bcde2c468c9f60"
+      "bytes": 5782,
+      "sha256": "0a0342dc4550257dfc07054c3578b2f2a88b63f0336e11172bb5846916106a99"
+    },
+    {
+      "file": "github-publication.json",
+      "bytes": 1966,
+      "sha256": "09d62325a473e365f9adaa17d58c051212cf9469870735079c27fae89800c996"
     },
     {
       "file": "README.md",
-      "bytes": 2955,
-      "sha256": "3840f8cac6432c310dbd88fb6e8a78b12c3f84e5854915c5aabb59986e330a27"
+      "bytes": 3310,
+      "sha256": "280b04a052f4cd68692858dc0eff2ee39ce97e07dfc34262b3df8648db63472b"
     }
   ],
-  "publication_status": "prepared_not_yet_uploaded"
+  "publication_status": "initial_commit_verified_receipt_refresh_prepared",
+  "verified_initial_commit": "e365361fd0387d7f89e04f6869f9561ccc333753"
 }

@@ -158,6 +158,10 @@
   "publication": {
     "repository": "Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
     "visibility": "private",
-    "status": "reviewed_artifacts_ready_for_upload"
+    "status": "initial_commit_verified",
+    "verified_commit_sha": "e365361fd0387d7f89e04f6869f9561ccc333753",
+    "repository_url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
+    "receipt": "validation/github-publication.json",
+    "verified_initial_root_file_count": 11
   }
 }

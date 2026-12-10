@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "verification_date": "2026-12-10",
+  "client_timezone": "Asia/Calcutta",
+  "repository_url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
+  "visibility": "private",
+  "verified_commit_sha": "e365361fd0387d7f89e04f6869f9561ccc333753",
+  "commit_url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/commit/e365361fd0387d7f89e04f6869f9561ccc333753",
+  "commit_title": "Add verified DEV1 HCM project, guide, video and HDL files",
+  "verified_initial_root_files": [
+    "README.md",
+    "execution-summary.json",
+    "hdl-runbook.md",
+    "termination-issue-and-retest.md",
+    "HCMWorkerPreferredName20261210.zip",
+    "Worker.dat",
+    "delivery-manifest.json",
+    "SHA256SUMS.txt",
+    "HCM_DEV1_Project_Step_by_Step.docx",
+    "HCM_DEV1_Step_by_Step_Silent.mp4",
+    "HCM_DEV1_Project_20261210.zip"
+  ],
+  "verified_initial_root_file_count": 11,
+  "verification_method": "Authenticated GitHub repository UI showed Private visibility, the saved commit and all eleven uploaded file links after processing completed.",
+  "evidence": [
+    {
+      "path": "evidence/public/delivery/074-github-first-publication.jpg",
+      "sha256": "eff82f2ae249791f98afb546d685303061f62846f0d7ae6c73a6276dd6d59481",
+      "review": "Actual unedited browser screenshot reviewed; approved repository identity and top file rows are visible. The separately retained private DOM readback establishes all file links and full commit SHA."
+    }
+  ],
+  "scope_boundary": "This receipt proves the initial artifact publication. A later delivery-receipt refresh may supersede the archive and metadata. The Word and video remain the reviewed versions. No self-referential final commit hash is claimed.",
+  "business_outcome": "Hire, UI updates and same-worker HDL update verified. Termination failed; worker remains active. Publication does not change the failed business outcome."
+}
