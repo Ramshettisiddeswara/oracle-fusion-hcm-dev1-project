@@ -10,7 +10,7 @@ These chapter videos are uploaded to GitHub and play here. Click **Play**, turn 
 
 ### 1. Overview and navigation
 
-https://github.com/user-attachments/assets/40bda485-c9e1-43a6-ae89-17c7df4b5a93
+https://github.com/user-attachments/assets/1af86c3f-093d-414d-911b-3af0d159c0d5
 
 ### 2. Create the fictional employee
 
