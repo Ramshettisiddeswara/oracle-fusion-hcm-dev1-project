@@ -4,10 +4,14 @@
   "repository_url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
   "release_scope": "New narrated media and captions, separate from the unchanged original execution package. The original delivery-manifest.json and SHA256SUMS.txt continue to describe the original baseline files only.",
   "publication_checkpoint": {
-    "state": "prepared_for_repository_file_upload",
-    "chapter_assets": "Eight chapter videos already uploaded to GitHub and verified in the private README draft preview.",
-    "readme_commit": "Handled separately by the repository owner; this manifest does not assert that a README commit has completed.",
-    "repository_public_visibility": "Not claimed; action-time confirmation and subsequent visibility/public-access verification remain required."
+    "state": "public_verified",
+    "repository_visibility": "public",
+    "user_approved_public_release": true,
+    "verified_readme_commit_sha": "cad024fcbcac7a250b18a8138322daf61ae70777",
+    "chapter_assets": "All eight videos referenced by the committed public README were retrieved anonymously and matched the reviewed local chapter SHA-256 hashes.",
+    "readme_player_markup": "Fresh anonymous repository HTML contains eight video elements, all eight chapter filenames/captions, and no sign-in-to-watch or play gate.",
+    "full_narrated_file": "Anonymous full-file download also matches the reviewed 17,681,451-byte narrated MP4.",
+    "metadata_refresh_scope": "This manifest records verification of the existing README commit. A later metadata-only commit does not change the reviewed media or claim a future commit hash."
   },
   "media": {
     "file": "HCM_DEV1_Project_Narrated.mp4",
@@ -61,7 +65,7 @@
   "repository_readme": {
     "file": "README.md",
     "bytes": 4421,
-    "sha256": "0501d6742cf766f73ef2ce0e1f0546fe01ba80a93844e998ab3965204acbd8bb"
+    "sha256": "5cd0179dbb1f78dd0b34c7b688e0e1106c0dd8e029919b4c2237b8c87edb4e5d"
   },
   "chapters": [
     {
@@ -73,7 +77,7 @@
       "duration_seconds": 108.91666666666667,
       "source_start_seconds": 0.0,
       "source_end_seconds": 108.91666666666666,
-      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/40bda485-c9e1-43a6-ae89-17c7df4b5a93",
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/1af86c3f-093d-414d-911b-3af0d159c0d5",
       "local_decode": "passed",
       "private_github_readme_preview": {
         "ready_state": 4,
@@ -81,6 +85,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 1474736,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     },
     {
@@ -100,6 +112,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 1919225,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     },
     {
@@ -119,6 +139,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 736835,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     },
     {
@@ -138,6 +166,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 1844159,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     },
     {
@@ -157,6 +193,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 3005218,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     },
     {
@@ -176,6 +220,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 4846840,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     },
     {
@@ -195,6 +247,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 3037093,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     },
     {
@@ -214,6 +274,14 @@
         "media_error": null,
         "duration_matches": true,
         "muted_during_this_check": true
+      },
+      "earlier_interactive_preview_scope": "Earlier private README preview verified the same unchanged media SHA-256. Current anonymous asset access is recorded separately below.",
+      "public_anonymous_verification": {
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "received_bytes": 238826,
+        "sha256_matches_reviewed_local_file": true,
+        "mp4_signature_verified": true
       }
     }
   ],
@@ -225,7 +293,7 @@
     "all_eight_players_advanced_with_expected_duration_and_no_error": true,
     "first_chapter_unmuted_playback_verified_by_execution_lead": true,
     "other_seven_players_muted_during_recorded_checks": true,
-    "public_access_verification_pending": true
+    "public_access_status_at_that_historical_checkpoint": "Not yet verified at the private preview checkpoint; current public verification is recorded separately."
   },
   "preserved_original_baseline": {
     "files": [
@@ -263,5 +331,23 @@
     "automatic_role_grants": "Not independently verified.",
     "hierarchy_or_approval_rule_repair_or_recovery_retry": "Not performed."
   },
-  "privacy_boundary": "This manifest contains only canonical unsigned GitHub chapter-asset URLs and portable artifact filenames. Raw captures, private metadata, local machine paths, authentication links and credentials are excluded. The original baseline retains its disclosed configured tenant references and execution identifiers; broader public exposure requires the separate informed visibility decision."
+  "privacy_boundary": "This manifest contains only canonical unsigned GitHub asset/repository URLs and portable artifact filenames. Raw captures, private metadata, local machine paths, signed authentication links and credentials are excluded. The user approved public exposure of the existing repository/history and disclosed configured tenant references and execution identifiers. This metadata refresh adds no new business-data or media exposure.",
+  "public_verification": {
+    "readme_commit_sha": "cad024fcbcac7a250b18a8138322daf61ae70777",
+    "receipt": {
+      "file": "PUBLIC_ANONYMOUS_VIDEO_VERIFICATION.json",
+      "bytes": 16910,
+      "sha256": "6cecb93b371f59c2e5c43f210e9803d3aacb073481af03a5eb207c4ab0ac5956"
+    },
+    "authentication_used": false,
+    "browser_cookies_or_session_used": false,
+    "anonymous_repository_http_status": 200,
+    "anonymous_readme_video_elements": 8,
+    "all_eight_chapter_filenames_and_captions_present": true,
+    "sign_in_to_watch_or_play_gate_detected": false,
+    "all_eight_assets_http_200_and_hash_matched": true,
+    "full_narrated_mp4_http_200_and_hash_matched": true,
+    "playback_compatibility_evidence": "All eight exact unchanged H.264/AAC chapter files previously reached readyState4 with advancing playback time and no media error in interactive GitHub preview. The same hashes are now anonymously retrievable and eight player elements appear in anonymous public HTML. A separate anonymous-browser audio-listening test is not claimed.",
+    "before_after_boundary": "Initial anonymous attachment requests returned404. After a public README reference commit, all eight committed chapter assets passed anonymous full-file verification. The receipt preserves the before/after results."
+  }
 }

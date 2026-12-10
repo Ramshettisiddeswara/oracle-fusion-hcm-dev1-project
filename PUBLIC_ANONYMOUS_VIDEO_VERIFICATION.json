@@ -1,0 +1,348 @@
+{
+  "schema_version": 2,
+  "verification_mode": "Anonymous public HTTPS retrieval; no browser session or cookies",
+  "readme_commit_sha": "cad024fcbcac7a250b18a8138322daf61ae70777",
+  "committed_readme": {
+    "canonical_url": "https://raw.githubusercontent.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/cad024fcbcac7a250b18a8138322daf61ae70777/README.md",
+    "http_status": 200,
+    "bytes": 4421,
+    "sha256": "5cd0179dbb1f78dd0b34c7b688e0e1106c0dd8e029919b4c2237b8c87edb4e5d",
+    "eight_unique_canonical_chapter_urls_parsed": true
+  },
+  "repository": {
+    "url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
+    "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+    "http_status": 200,
+    "html_bytes": 308198,
+    "html_sha256": "cccd7f428c767e6b9e1cf8fece22440b1041e6992383e6f7edcf967ce6021d8b",
+    "repository_name_present": true,
+    "project_title_present": true,
+    "server_rendered_video_elements": 8,
+    "chapter_checks": [
+      {
+        "chapter": 1,
+        "file": "HCM_DEV1_Chapter_01_opening.mp4",
+        "filename_in_html": true,
+        "caption": "1. Overview and navigation",
+        "caption_in_visible_text": true
+      },
+      {
+        "chapter": 2,
+        "file": "HCM_DEV1_Chapter_02_hire.mp4",
+        "filename_in_html": true,
+        "caption": "2. Create the fictional employee",
+        "caption_in_visible_text": true
+      },
+      {
+        "chapter": 3,
+        "file": "HCM_DEV1_Chapter_03_metadata.mp4",
+        "filename_in_html": true,
+        "caption": "3. Inspect HDL metadata",
+        "caption_in_visible_text": true
+      },
+      {
+        "chapter": 4,
+        "file": "HCM_DEV1_Chapter_04_saved-hire.mp4",
+        "filename_in_html": true,
+        "caption": "4. Submit and verify the hire",
+        "caption_in_visible_text": true
+      },
+      {
+        "chapter": 5,
+        "file": "HCM_DEV1_Chapter_05_hdl.mp4",
+        "filename_in_html": true,
+        "caption": "5. Prepare and load the HDL update",
+        "caption_in_visible_text": true
+      },
+      {
+        "chapter": 6,
+        "file": "HCM_DEV1_Chapter_06_lifecycle.mp4",
+        "filename_in_html": true,
+        "caption": "6. Personal and employment changes",
+        "caption_in_visible_text": true
+      },
+      {
+        "chapter": 7,
+        "file": "HCM_DEV1_Chapter_07_termination.mp4",
+        "filename_in_html": true,
+        "caption": "7. Termination attempt and actual outcome",
+        "caption_in_visible_text": true
+      },
+      {
+        "chapter": 8,
+        "file": "HCM_DEV1_Chapter_08_ending.mp4",
+        "filename_in_html": true,
+        "caption": "8. Results and remaining work",
+        "caption_in_visible_text": true
+      }
+    ],
+    "all_eight_chapter_filenames_present": true,
+    "all_eight_chapter_captions_present": true,
+    "sign_in_to_watch_or_play_gate_in_visible_text": false,
+    "final_https_host": "github.com",
+    "anonymous_page_access_passed": true,
+    "anonymous_readme_player_markup_verified": true
+  },
+  "chapters": [
+    {
+      "file": "HCM_DEV1_Chapter_01_opening.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/1af86c3f-093d-414d-911b-3af0d159c0d5",
+      "expected_bytes": 1474736,
+      "expected_sha256": "15d5dbc4dd3e683d670ec1b18252c78319a045fb0f8b946aea9b925a189771d8",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "1474736",
+      "received_bytes": 1474736,
+      "received_sha256": "15d5dbc4dd3e683d670ec1b18252c78319a045fb0f8b946aea9b925a189771d8",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    },
+    {
+      "file": "HCM_DEV1_Chapter_02_hire.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/5f87582f-026c-4ae3-9413-940ce232cdbe",
+      "expected_bytes": 1919225,
+      "expected_sha256": "f8d05326f3873a72cc1c6d7f1e4a53b17bf8d4a8be2f5ad709a7601ce82dc910",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "1919225",
+      "received_bytes": 1919225,
+      "received_sha256": "f8d05326f3873a72cc1c6d7f1e4a53b17bf8d4a8be2f5ad709a7601ce82dc910",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    },
+    {
+      "file": "HCM_DEV1_Chapter_03_metadata.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/281c2464-edbc-461b-867b-27f68207f53a",
+      "expected_bytes": 736835,
+      "expected_sha256": "4cd2b1680b2e924301b3f93bab2fc075c4d96d20bafaadb02361ba698f75dbc9",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "736835",
+      "received_bytes": 736835,
+      "received_sha256": "4cd2b1680b2e924301b3f93bab2fc075c4d96d20bafaadb02361ba698f75dbc9",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    },
+    {
+      "file": "HCM_DEV1_Chapter_04_saved-hire.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/17a4a047-52e4-450f-bab0-b4d8f829d07b",
+      "expected_bytes": 1844159,
+      "expected_sha256": "696fb4a8a459e2eeaee9832cfb36c52c37c4a7f116661cc9e2ae6b79c15c28b0",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "1844159",
+      "received_bytes": 1844159,
+      "received_sha256": "696fb4a8a459e2eeaee9832cfb36c52c37c4a7f116661cc9e2ae6b79c15c28b0",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    },
+    {
+      "file": "HCM_DEV1_Chapter_05_hdl.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/8f0f7c21-0868-4fc7-92c3-286f1129f51d",
+      "expected_bytes": 3005218,
+      "expected_sha256": "9d5113d5c38a6dbf33f498b1888d6d51ac99b4fdeaa9b4bca0407fb2917b3cf4",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "3005218",
+      "received_bytes": 3005218,
+      "received_sha256": "9d5113d5c38a6dbf33f498b1888d6d51ac99b4fdeaa9b4bca0407fb2917b3cf4",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    },
+    {
+      "file": "HCM_DEV1_Chapter_06_lifecycle.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/89b3eb87-e8e4-4c15-a324-ea51b6c95cdf",
+      "expected_bytes": 4846840,
+      "expected_sha256": "8ef8bfbda4b098571ebddb359defc3a96df964bb35cfa531ea90d70b6452aaad",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "4846840",
+      "received_bytes": 4846840,
+      "received_sha256": "8ef8bfbda4b098571ebddb359defc3a96df964bb35cfa531ea90d70b6452aaad",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    },
+    {
+      "file": "HCM_DEV1_Chapter_07_termination.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/08b1c762-0755-407d-a0b8-4e9b9088797c",
+      "expected_bytes": 3037093,
+      "expected_sha256": "14fbbebb41add3a768222ff017d55cba62d442011df1c34bb1362a46bbe37255",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "3037093",
+      "received_bytes": 3037093,
+      "received_sha256": "14fbbebb41add3a768222ff017d55cba62d442011df1c34bb1362a46bbe37255",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    },
+    {
+      "file": "HCM_DEV1_Chapter_08_ending.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/a5fc2d21-051e-40cf-81e9-d54f56f9d7a5",
+      "expected_bytes": 238826,
+      "expected_sha256": "90c74c5b105ad3313d1642df9cfa06664718c8d1bff3b60ec8a5d709a9d0ac93",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "238826",
+      "received_bytes": 238826,
+      "received_sha256": "90c74c5b105ad3313d1642df9cfa06664718c8d1bff3b60ec8a5d709a9d0ac93",
+      "mp4_ftyp_signature": true,
+      "redirected": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "hash_matches_local": true,
+      "received_bytes_match_local": true,
+      "anonymous_retrieval_passed": true
+    }
+  ],
+  "chapter_count": 8,
+  "all_eight_chapter_retrievals_passed": true,
+  "full_movie_repository_file": {
+    "canonical_url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/raw/refs/heads/main/HCM_DEV1_Project_Narrated.mp4",
+    "authentication": "none; fresh urllib opener with no cookie jar or Authorization/Cookie headers",
+    "expected_bytes": 17681451,
+    "expected_sha256": "ff4599cac10cf07cd2dd81308a3c710db31035df8793aae3e0b59fc5a24542a4",
+    "http_status": 200,
+    "content_type": "application/octet-stream",
+    "content_length_header": "17681451",
+    "received_bytes": 17681451,
+    "received_sha256": "ff4599cac10cf07cd2dd81308a3c710db31035df8793aae3e0b59fc5a24542a4",
+    "mp4_ftyp_signature": true,
+    "final_https_host": "raw.githubusercontent.com",
+    "hash_matches_local": true,
+    "anonymous_retrieval_passed": true
+  },
+  "network_authentication_used": false,
+  "browser_state_used": false,
+  "signed_redirect_queries_recorded": false,
+  "before_public_readme_rebind": {
+    "repo_public_page_status": 200,
+    "old_asset_http_statuses": [
+      {
+        "file": "HCM_DEV1_Chapter_01_opening.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/40bda485-c9e1-43a6-ae89-17c7df4b5a93",
+        "http_status": 404
+      },
+      {
+        "file": "HCM_DEV1_Chapter_02_hire.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/5f87582f-026c-4ae3-9413-940ce232cdbe",
+        "http_status": 404
+      },
+      {
+        "file": "HCM_DEV1_Chapter_03_metadata.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/281c2464-edbc-461b-867b-27f68207f53a",
+        "http_status": 404
+      },
+      {
+        "file": "HCM_DEV1_Chapter_04_saved-hire.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/17a4a047-52e4-450f-bab0-b4d8f829d07b",
+        "http_status": 404
+      },
+      {
+        "file": "HCM_DEV1_Chapter_05_hdl.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/8f0f7c21-0868-4fc7-92c3-286f1129f51d",
+        "http_status": 404
+      },
+      {
+        "file": "HCM_DEV1_Chapter_06_lifecycle.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/89b3eb87-e8e4-4c15-a324-ea51b6c95cdf",
+        "http_status": 404
+      },
+      {
+        "file": "HCM_DEV1_Chapter_07_termination.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/08b1c762-0755-407d-a0b8-4e9b9088797c",
+        "http_status": 404
+      },
+      {
+        "file": "HCM_DEV1_Chapter_08_ending.mp4",
+        "canonical_url": "https://github.com/user-attachments/assets/a5fc2d21-051e-40cf-81e9-d54f56f9d7a5",
+        "http_status": 404
+      }
+    ],
+    "fresh_first_before_commit": {
+      "stage": "fresh_public_first_chapter_before_readme_commit",
+      "file": "HCM_DEV1_Chapter_01_opening.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/1af86c3f-093d-414d-911b-3af0d159c0d5",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "expected_bytes": 1474736,
+      "expected_sha256": "15d5dbc4dd3e683d670ec1b18252c78319a045fb0f8b946aea9b925a189771d8",
+      "http_status": 404,
+      "anonymous_retrieval_passed": false,
+      "error_type": "HTTPError"
+    },
+    "fresh_first_after_commit": {
+      "stage": "fresh_public_first_chapter_after_readme_commit",
+      "readme_commit_sha": "cad024fcbcac7a250b18a8138322daf61ae70777",
+      "file": "HCM_DEV1_Chapter_01_opening.mp4",
+      "canonical_url": "https://github.com/user-attachments/assets/1af86c3f-093d-414d-911b-3af0d159c0d5",
+      "authentication": "none; fresh urllib opener without cookie jar or Authorization/Cookie headers",
+      "expected_bytes": 1474736,
+      "expected_sha256": "15d5dbc4dd3e683d670ec1b18252c78319a045fb0f8b946aea9b925a189771d8",
+      "http_status": 200,
+      "content_type": "video/mp4",
+      "content_length_header": "1474736",
+      "received_bytes": 1474736,
+      "received_sha256": "15d5dbc4dd3e683d670ec1b18252c78319a045fb0f8b946aea9b925a189771d8",
+      "hash_matches_local": true,
+      "mp4_ftyp_signature": true,
+      "final_https_host": "github-production-user-asset-6210df.s3.amazonaws.com",
+      "anonymous_retrieval_passed": true
+    },
+    "interpretation": "Old private-era attachments and the freshfirstassetinitiallyreturnedanonymous404. AfterthepublicREADMEreferencecommit,thecurrenteightREADMEassetswerefetchedanonymouslyandcomparedbyteforbyteviaSHA256.",
+    "repository_page_before_rebind": {
+      "url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
+      "authentication": "none; fresh urllib opener with no cookie jar or Authorization/Cookie headers",
+      "http_status": 200,
+      "repository_name_present": true,
+      "project_title_present": true,
+      "chapter_assets_present": 0,
+      "final_https_host": "github.com",
+      "anonymous_page_access_passed": true,
+      "verification_note": "Anonymous repositorypageHTTP200verifiedbeforeattachmentrebind; committedREADMEwasindependentlyfetchedanonymouslyforthischeck."
+    }
+  },
+  "overall_status": "public_repository_full_movie_and_all_eight_readme_chapters_anonymous_verified",
+  "scope_boundary": "Anonymous HTTP status, full byte counts, MP4 signatures and SHA-256 equality verify public retrieval of the exact local chapter files. Fresh anonymous HTML verifies eight player elements and chapter captions without a sign-in-to-watch gate. Earlier interactive playback and local decode QA support compatibility of the same unchanged files; separate anonymous-browser audio listening was not performed.",
+  "playback_compatibility_evidence": {
+    "earlier_interactive_github_preview_count": 8,
+    "earlier_all_ready_state_four_and_time_advanced_without_media_error": true,
+    "earlier_interactive_check_receipt_sha256": "21ff81f60b5de95d7ff3d3c524745291699b3e832c7e7bba24b044eca4be4c01",
+    "anonymous_downloads_match_exact_previously_playable_local_files": true,
+    "native_h264_aac_full_decode_qa": "passed for these same unchanged chapter hashes",
+    "evidence_boundary": "Combines earlier interactive GitHub playback, unchanged H.264/AAC media hashes, current anonymous byte retrieval, and anonymous server-rendered eight-player markup. It does not claim a separate anonymous-browser audio-listening test."
+  }
+}
