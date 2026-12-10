@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "delivery_date": "2026-12-10",
+  "project_folder": "oracle-fusion-hcm-dev1-project",
+  "archive_file_count": 110,
+  "archive_crc": "passed",
+  "private_data_and_local_encoder_included": false,
+  "artifacts": [
+    {
+      "file": "HCM_DEV1_Project_20261210.zip",
+      "bytes": 15828825,
+      "sha256": "16a38280c639298b10857199b50fdb28f87dd632c5733c464c2216e6e1cfcd97"
+    },
+    {
+      "file": "HCM_DEV1_Project_Step_by_Step.docx",
+      "bytes": 2836833,
+      "sha256": "6bd4464d8299b6ad25e248613c1e9c947cff7b10f172e1ff97be97a9e710845e"
+    },
+    {
+      "file": "HCM_DEV1_Step_by_Step_Silent.mp4",
+      "bytes": 8962518,
+      "sha256": "c826294717b30bec0fd3ce06445c8af6abaec16c365d01ce8f6ce7dca3aada0d"
+    },
+    {
+      "file": "HCMWorkerPreferredName20261210.zip",
+      "bytes": 254,
+      "sha256": "80858e3a7f46bc52f4a17faa6cf7ee06abb6ea68f53a1928511ee7a946409e4d"
+    },
+    {
+      "file": "Worker.dat",
+      "bytes": 157,
+      "sha256": "5f58ed945ad0b035a6646aedfcf78231ebb80a2b72ad0575fcb876aac19d3094"
+    },
+    {
+      "file": "hdl-runbook.md",
+      "bytes": 11754,
+      "sha256": "eedc015b137ad7b38090ed756b90923ec123cfa2dcaf0ad3f267a0d5121bd758"
+    },
+    {
+      "file": "termination-issue-and-retest.md",
+      "bytes": 4607,
+      "sha256": "2c8e4df74150d73cd9b1465046e9febff4cbc4616a4e2fe8db95381d523caff4"
+    },
+    {
+      "file": "execution-summary.json",
+      "bytes": 5527,
+      "sha256": "2ab6abb1f4f05a1603ea6990b26e1d8198e3c3b611849fb449bcde2c468c9f60"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2955,
+      "sha256": "3840f8cac6432c310dbd88fb6e8a78b12c3f84e5854915c5aabb59986e330a27"
+    }
+  ],
+  "publication_status": "prepared_not_yet_uploaded"
+}

@@ -1,0 +1,3 @@
+SET PURGE_FUTURE_CHANGES N
+METADATA|PersonName|PersonNumber|NameType|EffectiveStartDate|KnownAs
+MERGE|PersonName|FSCRHCM261210A|GLOBAL|2026/12/06|FscrHDL

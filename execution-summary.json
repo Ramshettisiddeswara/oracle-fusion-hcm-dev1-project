@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "execution_date": "2026-12-10",
+  "client_timezone": "Asia/Calcutta",
+  "environment": {
+    "name": "DEV1",
+    "type": "nonproduction",
+    "release": "26D",
+    "version": "11.13.26.10.0"
+  },
+  "scope": "One fictional employee: Core HR lifecycle and a same-worker HCM Data Loader update",
+  "worker": {
+    "synthetic": true,
+    "person_number": "FSCRHCM261210A",
+    "name": "FscrTest LifecycleDecTen",
+    "assignment_number": "EFSCRHCM261210A",
+    "country": "India",
+    "legal_employer": "Synergy Couriers IN LE",
+    "business_unit": "Synergy Couriers IN BU"
+  },
+  "results": [
+    {
+      "operation": "Hire",
+      "effective_date": "2026-12-01",
+      "result": "saved_and_independently_verified"
+    },
+    {
+      "operation": "Department change",
+      "effective_date": "2026-12-03",
+      "from": "Finance",
+      "to": "Accounting",
+      "result": "saved_and_independently_verified"
+    },
+    {
+      "operation": "Job change",
+      "effective_date": "2026-12-04",
+      "from": "Analyst JOB049",
+      "to": "Auditor JOB050",
+      "result": "saved_and_independently_verified"
+    },
+    {
+      "operation": "Manager change",
+      "effective_date": "2026-12-05",
+      "from": "Configured Manager A",
+      "to": "Configured Manager B",
+      "result": "saved_and_independently_verified",
+      "privacy_note": "Real configured manager identities are omitted from the publication."
+    },
+    {
+      "operation": "HDL Preferred Name update",
+      "effective_date": "2026-12-06",
+      "field": "KnownAs",
+      "from": null,
+      "to": "FscrHDL",
+      "result": "saved_and_independently_verified"
+    },
+    {
+      "operation": "Home Email update",
+      "effective_date": "2026-12-07",
+      "to": "fscr.hcm.261210@example.invalid",
+      "result": "saved_and_independently_verified",
+      "primary": true
+    },
+    {
+      "operation": "Termination",
+      "requested_effective_date": "2026-12-10",
+      "result": "failed_in_approval_workflow",
+      "transaction_id": "300000055026413",
+      "error_code": "BPEL_TASK_30082",
+      "cause": "The LM rule in TerminationsRuleSet cannot resolve a supervisor for the submitting account.",
+      "task": "TerminationsApproval",
+      "rule": "TerminationsApprovalRules"
+    }
+  ],
+  "hdl": {
+    "file": "Worker.dat",
+    "zip": "HCMWorkerPreferredName20261210.zip",
+    "content_id": "UCMFA05280042",
+    "component": "PersonName",
+    "user_key": [
+      "PersonNumber",
+      "NameType"
+    ],
+    "name_type": "GLOBAL",
+    "import_success_percent": 100,
+    "load_success_percent": 100,
+    "file_lines": 1,
+    "failed_lines": 0,
+    "loaded_objects": 1,
+    "failed_objects": 0,
+    "pending_objects": 0,
+    "requests": [
+      {
+        "id": "5427051",
+        "purpose": "Import only",
+        "status": "Succeeded",
+        "displayed_elapsed": "00:01:41"
+      },
+      {
+        "id": "5427072",
+        "purpose": "Application load",
+        "status": "Succeeded",
+        "displayed_elapsed": "00:00:29"
+      },
+      {
+        "id": "5427075",
+        "purpose": "Manage HCM Data Loader Post Processes",
+        "status": "Succeeded",
+        "displayed_elapsed": "00:00:40"
+      },
+      {
+        "id": "5427076",
+        "purpose": "Update Oracle Search Indexes with HCM Data Loader Changes",
+        "status": "Succeeded",
+        "displayed_elapsed": "00:00:19"
+      }
+    ],
+    "timing_note": "Individual displayed process durations only; no end-to-end timing, savings or concurrency benefit is claimed. Pod display timezone was not verified."
+  },
+  "security": {
+    "automatic_role_requests": [
+      "Custom Employee",
+      "Employee",
+      "Next Gen Human Resource Help Desk User"
+    ],
+    "user_approved_submission": true,
+    "actual_role_grants_verified": false,
+    "reporting_hierarchy_or_approval_rules_changed": false
+  },
+  "final_saved_state": {
+    "as_of": "2026-12-10",
+    "assignment_status": "Active - Payroll Eligible",
+    "department": "Accounting",
+    "job": "Auditor JOB050",
+    "worker_terminated": false,
+    "terminated_relationships_included_in_search": true
+  },
+  "remaining_action": "An authorized HCM/workflow administrator must correct the submitting-account supervisor hierarchy or the approved rule configuration, then inspect and recover/retry the existing failed transaction. Recheck approval completion and persisted worker status; do not create a duplicate employee or a second termination blindly.",
+  "not_tested": [
+    "HDL repeated execution/idempotence",
+    "HDL deliberate negative data cases",
+    "HDL rollback",
+    "Approval-rule repair and retry",
+    "Salary or payroll processing",
+    "Actual provisioned-role grants"
+  ],
+  "media": {
+    "format": "Silent screenshot-based walkthrough of actual captured steps",
+    "continuous_screen_recording": false,
+    "screenshots": 65,
+    "word_pages": 56,
+    "video_duration_seconds": 440,
+    "video_bytes": 8962518,
+    "word_sha256": "6bd4464d8299b6ad25e248613c1e9c947cff7b10f172e1ff97be97a9e710845e",
+    "video_sha256": "c826294717b30bec0fd3ce06445c8af6abaec16c365d01ce8f6ce7dca3aada0d",
+    "document_and_video_review": "passed"
+  },
+  "publication": {
+    "repository": "Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
+    "visibility": "private",
+    "status": "reviewed_artifacts_ready_for_upload"
+  }
+}
