@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "project_title": "Oracle Fusion HCM: Core HR Lifecycle & HDL Project",
+  "repository_url": "https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project",
+  "release_scope": "New narrated media and captions, separate from the unchanged original execution package. The original delivery-manifest.json and SHA256SUMS.txt continue to describe the original baseline files only.",
+  "publication_checkpoint": {
+    "state": "prepared_for_repository_file_upload",
+    "chapter_assets": "Eight chapter videos already uploaded to GitHub and verified in the private README draft preview.",
+    "readme_commit": "Handled separately by the repository owner; this manifest does not assert that a README commit has completed.",
+    "repository_public_visibility": "Not claimed; action-time confirmation and subsequent visibility/public-access verification remain required."
+  },
+  "media": {
+    "file": "HCM_DEV1_Project_Narrated.mp4",
+    "description": "English narrated chronological presentation of actual reviewed screenshots with generated chapter cards; not a continuous live desktop recording.",
+    "duration_seconds": 1057.3333333333333,
+    "duration_display_rounded": "17 minutes 37 seconds",
+    "width": 1920,
+    "height": 1080,
+    "frames_per_second": 24,
+    "video_codec": "H.264/AVC Main Profile Level 4.0",
+    "audio_codec": "AAC",
+    "voice": {
+      "name": "Microsoft David Desktop",
+      "language": "en-US",
+      "generated_narration": true
+    },
+    "reviewed_actual_screenshots": 65,
+    "generated_cards": 8,
+    "total_slides": 73,
+    "original_screenshot_order_preserved": true,
+    "source_screenshot_hashes_unchanged": true,
+    "script_sha256": "7d5db9f0eab4759436cbdcefa166a5ddbd26b07f45705a13461931982d29eb60",
+    "script_factual_privacy_review": "passed",
+    "full_audio_video_decode": "passed",
+    "visual_review": "passed",
+    "subtitle_cues": 219,
+    "subtitle_timing_review": "passed"
+  },
+  "files": [
+    {
+      "file": "HCM_DEV1_Project_Narrated.mp4",
+      "bytes": 17681451,
+      "sha256": "ff4599cac10cf07cd2dd81308a3c710db31035df8793aae3e0b59fc5a24542a4"
+    },
+    {
+      "file": "HCM_DEV1_Narration_Transcript.txt",
+      "bytes": 19232,
+      "sha256": "eb04a322a9d9a7deddd534748616a17f1b78205711b87045c039c0585a64fd04"
+    },
+    {
+      "file": "HCM_DEV1_Narrated.srt",
+      "bytes": 23284,
+      "sha256": "0c373e07b970a5e847ff7c4501252b3bbc3843f09247cada614a8fabc96af362"
+    },
+    {
+      "file": "HCM_DEV1_Narrated.vtt",
+      "bytes": 23294,
+      "sha256": "b0b598cec99331de48ae759b021e1db965687499132271f7033339a3868acb89"
+    }
+  ],
+  "repository_readme": {
+    "file": "README.md",
+    "bytes": 4421,
+    "sha256": "0501d6742cf766f73ef2ce0e1f0546fe01ba80a93844e998ab3965204acbd8bb"
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "file": "HCM_DEV1_Chapter_01_opening.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_01_opening.mp4",
+      "bytes": 1474736,
+      "sha256": "15d5dbc4dd3e683d670ec1b18252c78319a045fb0f8b946aea9b925a189771d8",
+      "duration_seconds": 108.91666666666667,
+      "source_start_seconds": 0.0,
+      "source_end_seconds": 108.91666666666666,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/40bda485-c9e1-43a6-ae89-17c7df4b5a93",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    },
+    {
+      "chapter": 2,
+      "file": "HCM_DEV1_Chapter_02_hire.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_02_hire.mp4",
+      "bytes": 1919225,
+      "sha256": "f8d05326f3873a72cc1c6d7f1e4a53b17bf8d4a8be2f5ad709a7601ce82dc910",
+      "duration_seconds": 126.41666666666667,
+      "source_start_seconds": 108.91666666666666,
+      "source_end_seconds": 235.33333333333331,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/5f87582f-026c-4ae3-9413-940ce232cdbe",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    },
+    {
+      "chapter": 3,
+      "file": "HCM_DEV1_Chapter_03_metadata.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_03_metadata.mp4",
+      "bytes": 736835,
+      "sha256": "4cd2b1680b2e924301b3f93bab2fc075c4d96d20bafaadb02361ba698f75dbc9",
+      "duration_seconds": 42.083333333333336,
+      "source_start_seconds": 235.33333333333331,
+      "source_end_seconds": 277.4166666666667,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/281c2464-edbc-461b-867b-27f68207f53a",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    },
+    {
+      "chapter": 4,
+      "file": "HCM_DEV1_Chapter_04_saved-hire.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_04_saved-hire.mp4",
+      "bytes": 1844159,
+      "sha256": "696fb4a8a459e2eeaee9832cfb36c52c37c4a7f116661cc9e2ae6b79c15c28b0",
+      "duration_seconds": 115.58333333333333,
+      "source_start_seconds": 277.4166666666667,
+      "source_end_seconds": 393.0,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/17a4a047-52e4-450f-bab0-b4d8f829d07b",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    },
+    {
+      "chapter": 5,
+      "file": "HCM_DEV1_Chapter_05_hdl.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_05_hdl.mp4",
+      "bytes": 3005218,
+      "sha256": "9d5113d5c38a6dbf33f498b1888d6d51ac99b4fdeaa9b4bca0407fb2917b3cf4",
+      "duration_seconds": 178.08333333333334,
+      "source_start_seconds": 393.0,
+      "source_end_seconds": 571.0833333333334,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/8f0f7c21-0868-4fc7-92c3-286f1129f51d",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    },
+    {
+      "chapter": 6,
+      "file": "HCM_DEV1_Chapter_06_lifecycle.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_06_lifecycle.mp4",
+      "bytes": 4846840,
+      "sha256": "8ef8bfbda4b098571ebddb359defc3a96df964bb35cfa531ea90d70b6452aaad",
+      "duration_seconds": 284.6666666666667,
+      "source_start_seconds": 571.0833333333334,
+      "source_end_seconds": 855.7499999999997,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/89b3eb87-e8e4-4c15-a324-ea51b6c95cdf",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    },
+    {
+      "chapter": 7,
+      "file": "HCM_DEV1_Chapter_07_termination.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_07_termination.mp4",
+      "bytes": 3037093,
+      "sha256": "14fbbebb41add3a768222ff017d55cba62d442011df1c34bb1362a46bbe37255",
+      "duration_seconds": 183.66666666666666,
+      "source_start_seconds": 855.7499999999997,
+      "source_end_seconds": 1039.4166666666663,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/08b1c762-0755-407d-a0b8-4e9b9088797c",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    },
+    {
+      "chapter": 8,
+      "file": "HCM_DEV1_Chapter_08_ending.mp4",
+      "local_delivery_file": "chapters/HCM_DEV1_Chapter_08_ending.mp4",
+      "bytes": 238826,
+      "sha256": "90c74c5b105ad3313d1642df9cfa06664718c8d1bff3b60ec8a5d709a9d0ac93",
+      "duration_seconds": 17.916666666666668,
+      "source_start_seconds": 1039.4166666666663,
+      "source_end_seconds": 1057.333333333333,
+      "github_uploaded_asset_url": "https://github.com/user-attachments/assets/a5fc2d21-051e-40cf-81e9-d54f56f9d7a5",
+      "local_decode": "passed",
+      "private_github_readme_preview": {
+        "ready_state": 4,
+        "playback_time_advanced": true,
+        "media_error": null,
+        "duration_matches": true,
+        "muted_during_this_check": true
+      }
+    }
+  ],
+  "historical_private_preview_proof": {
+    "context": "Authenticated GitHub README draft preview while the repository was private; not proof of anonymous public access.",
+    "chapter_asset_map_sha256": "37b84f09f8650f9a3fbf225d06376539f3cc6a71ac6b7450d91ec91ce9d7a247",
+    "player_check_receipt_sha256": "21ff81f60b5de95d7ff3d3c524745291699b3e832c7e7bba24b044eca4be4c01",
+    "all_eight_players_ready_state_four": true,
+    "all_eight_players_advanced_with_expected_duration_and_no_error": true,
+    "first_chapter_unmuted_playback_verified_by_execution_lead": true,
+    "other_seven_players_muted_during_recorded_checks": true,
+    "public_access_verification_pending": true
+  },
+  "preserved_original_baseline": {
+    "files": [
+      {
+        "file": "HCM_DEV1_Project_Step_by_Step.docx",
+        "bytes": 2836833,
+        "sha256": "6bd4464d8299b6ad25e248613c1e9c947cff7b10f172e1ff97be97a9e710845e"
+      },
+      {
+        "file": "HCM_DEV1_Step_by_Step_Silent.mp4",
+        "bytes": 8962518,
+        "sha256": "c826294717b30bec0fd3ce06445c8af6abaec16c365d01ce8f6ce7dca3aada0d"
+      },
+      {
+        "file": "HCM_DEV1_Project_20261210.zip",
+        "bytes": 15871807,
+        "sha256": "e381bfbe29d9bebd33737f834273751ed775c5a60e2e377ab0cac903d63216c6"
+      }
+    ],
+    "baseline_execution_date": "2026-12-10",
+    "original_initial_archive": {
+      "commit_sha": "e365361fd0387d7f89e04f6869f9561ccc333753",
+      "bytes": 15828825,
+      "sha256": "16a38280c639298b10857199b50fdb28f87dd632c5733c464c2216e6e1cfcd97"
+    },
+    "baseline_receipt_refresh_commit": "4d2416df23879f201fb67ebbdc510a6496784384",
+    "word_and_original_video_and_project_zip_modified": false,
+    "baseline_manifest_scope": "delivery-manifest.json and SHA256SUMS.txt retain their original baseline meaning. This new manifest describes the additional narrated release."
+  },
+  "business_result_boundary": {
+    "hire_and_ui_updates": "Saved and independently verified for one fictional employee.",
+    "hdl": "Verified update of the existing global PersonName KnownAs; it did not create a second employee.",
+    "termination": "Original transaction failed in approval processing; no successful termination or recovery is claimed.",
+    "follow_up": "Separate read-only11December2026 check found the worker Active - Payroll Eligible; this is outside the frozen65screenshots.",
+    "automatic_role_grants": "Not independently verified.",
+    "hierarchy_or_approval_rule_repair_or_recovery_retry": "Not performed."
+  },
+  "privacy_boundary": "This manifest contains only canonical unsigned GitHub chapter-asset URLs and portable artifact filenames. Raw captures, private metadata, local machine paths, authentication links and credentials are excluded. The original baseline retains its disclosed configured tenant references and execution identifiers; broader public exposure requires the separate informed visibility decision."
+}

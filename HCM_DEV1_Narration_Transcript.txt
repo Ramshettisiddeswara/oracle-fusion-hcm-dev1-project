@@ -1,0 +1,223 @@
+Oracle Fusion HCM: Core HR Lifecycle & HDL Project
+English narration — Microsoft David Desktop
+
+Actual reviewed Oracle screenshots with generated chapter cards. This is a narrated presentation, not a continuous desktop recording.
+
+00:00:00.000  CHAPTER  Oracle Fusion HCM: Core HR Lifecycle & HDL Project
+Oracle Fusion HCM, Core HR Lifecycle and HDL Project. We follow one fictional employee through a saved hire and verified updates, then explain the termination workflow failure.
+
+00:00:14.792  HCM-001  Open Navigator after sign-in
+After signing in to the DEV1 training environment, open Navigator. My Client Groups is visible here; the private host address and credentials are not part of this explanation.
+
+00:00:28.042  HCM-002  Locate Data Exchange
+Expand My Client Groups and locate Data Exchange. This narrow menu wraps several labels, so it shows the navigation choice without proving that every Core HR task is visible.
+
+00:00:41.167  HCM-003  Open Data Exchange
+Open Data Exchange from My Client Groups. This frame confirms the page, but the loader links extend beyond the narrow viewport; do not read it as an import or load result.
+
+00:00:54.000  HCM-004  Inspect the business-object catalog
+Open View Business Objects to inspect the loader contract available in this environment. The catalog and search controls are visible, but no Worker result or attribute definition is established yet.
+
+00:01:07.708  HCM-005  Search for Worker
+Enter Worker in the business-object search. This frame shows the query, not its result row or rollback capability; the action menu and actual downloaded files provide separate evidence.
+
+00:01:21.292  HCM-006  Review Worker download actions
+Open the Worker row action menu. It offers a metadata template and an overview spreadsheet; the visible menu explains the available downloads, but does not itself confirm that either download finished.
+
+00:01:35.500  HCM-007  Check the overview download
+The notice confirms that the overview spreadsheet downloaded. That workbook was an empty connected-spreadsheet shell, so required loader keys were checked separately in the actual attribute metadata.
+
+00:01:48.917  CHAPTER  Create the fictional employee
+Create the fictional employee through the hire flow. Enter only test data, review configured references, and obtain approval for the automatic role requests before submission.
+
+00:02:01.667  HCM-008  Start Hire an Employee
+From My Client Groups, open New Person and select Hire an Employee. This page provides the actual entry point for our fictional employee; opening the task has not created a saved worker.
+
+00:02:15.333  HCM-009  Inspect the initial identification form
+The initial identification form shows the default hire date and empty identity fields. We will change the date to December first; the date displayed at this initial checkpoint is not the final value.
+
+00:02:29.208  HCM-010  Enter and revalidate the identity
+Enter the test person number and last name. First Name is still blank after the legal-employer layout refresh, so this screenshot is not yet evidence of the fully revalidated identity.
+
+00:02:42.375  HCM-011  Confirm the fictional name
+Re-enter FscrTest as the first name and check LifecycleDecTen as the last name. This test uses India and the configured Synergy Couriers legal employer; nothing has been submitted yet.
+
+00:02:56.583  HCM-012  Enter the fictional home address
+Enter the fictional Hyderabad home address and resolve Telangana and the postal code. The phone grid is empty; email and legislative details are outside this view, and the hire remains a draft.
+
+00:03:10.458  HCM-013  Select the configured job
+Search the job lookup using the displayed code and select its result. JOB049 is visible here, while the Analyst name column is offscreen; the assignment value is confirmed separately.
+
+00:03:24.583  HCM-015  Review automatic role requests
+Review the automatic requests for Custom Employee, Employee, and Next Generation Human Resource Help Desk User. Salary was left blank outside this view; submission paused for approval, and requests are not verified grants.
+
+00:03:40.750  HCM-016  Review before authorized submission
+The hire review identifies the fictional worker and the December first hire date. At this captured checkpoint, submission is still paused for role-request approval; a review screen does not prove saved employment.
+
+00:03:55.333  CHAPTER  Inspect the actual loader metadata
+While hire approval was pending, we checked loader metadata in a separate tab. The intended HDL change targets this same person only after the hire is saved.
+
+00:04:07.333  HCM-017  Read the Person Name keys
+Inspect the PersonName attributes. Person Number and Name Type identify the user key, while required-field flags are contextual; Effective Start Date is confirmed in the full metadata beyond this frame.
+
+00:04:22.000  HCM-018  Verify the Known As attribute
+Filter the metadata for KnownAs. It identifies Preferred Name as optional text and supports our intended update field; attribute availability alone does not establish an import, application load, or saved change.
+
+00:04:37.417  CHAPTER  Submit and verify the hire
+With the role requests approved, return to the reviewed hire. Submit once, then verify persistence through an exact-person search and an independent reopen.
+
+00:04:49.250  HCM-019  Return after explicit approval
+The user has now explicitly approved the three automatic role requests and hire submission. Recheck the same fictional identity on Review; the approval came from the user decision, not this screenshot.
+
+00:05:03.542  HCM-020  Confirm the hire submission warning
+Choose Submit on the approved review. Fusion asks whether to submit the request; confirming this warning continues the authorized action, but it is not yet evidence of a saved employee.
+
+00:05:16.625  HCM-021  Record the submission confirmation
+Fusion confirms that the hire request was submitted. This establishes submission only; it does not prove employee persistence, workflow completion, or actual role provisioning, so we verify the saved person next.
+
+00:05:32.333  HCM-022  Search the exact saved person
+Search Person Management using the exact test person number. One result shows Finance, Bangalore, and Analyst; clipped result cells require the reopened employment record to confirm complete keys and status.
+
+00:05:47.208  HCM-023  Reopen saved Employment
+Open that exact search result. Saved Employment verifies the India legal employer, December first hire date, assignment number, business unit, and Active Payroll Eligible status; this independently establishes the saved hire.
+
+00:06:03.833  HCM-024  Inspect Person before the loader update
+Open Tasks, then Person, for the saved fictional worker. The current view shows the name and address before the HDL update; communication fields below the viewport are not visually verified here.
+
+00:06:18.625  HCM-025  Record the original name history
+Open Name History before changing the preferred name. One Created row is effective December first; preserving this baseline lets us distinguish the later dated update from a second employee or recreated name.
+
+00:06:33.000  CHAPTER  Prepare and load the HDL update
+The prepared archive contains one Worker dot dat file. Its merge updates only the existing global name’s KnownAs value to FscrHDL, effective December sixth; it does not create another employee.
+
+00:06:48.542  HCM-026  Return to Data Exchange
+Return to Data Exchange to begin the loader workflow. This transition shows the HCM Data Loader area, while Import and Load Data is outside the viewport; it is not a processing result.
+
+00:07:02.583  HCM-029  Record the original private setting
+While the import runs, prepare the project repository. Private is selected at this historical creation checkpoint; the owner and repository name are offscreen, and this does not establish the current release visibility.
+
+00:07:18.583  HCM-030  Verify import success before loading
+Refresh the project data set after staging. Import is successful with one file line and zero failed lines, but the single pending object has not been loaded into the application yet.
+
+00:07:31.792  HCM-031  Read the staged-line progress
+Open Review Progress. One file line was imported successfully, with none failed; Loaded Objects is still Not processed, so its pending object count must not be reported as a saved application update.
+
+00:07:46.917  HCM-032  Match the staged global-name key
+Open the imported object and check its concatenated user key. The staged Person Name belongs to the same fictional employee and GLOBAL name type; successful import still precedes application-load verification.
+
+00:08:01.625  HCM-033  Review application-load parameters
+Open Load Business Object for this verified data set. All refers to the objects inside this single data set; the displayed thread setting does not prove actual parallel processing or completion.
+
+00:08:15.500  HCM-034  Submit the application load
+After checking the staged keys, submit the load. The remaining key panel shows GLOBAL and a clipped person-number cell; the submission event is recorded separately, and completion still needs verification.
+
+00:08:29.958  HCM-035  Check the application-load result
+Refresh the intended Person Name object after processing. Its full readback reports load success, although the visible cell is clipped; the next saved-history checks establish the actual business value independently.
+
+00:08:45.250  HCM-036  Record the capture-time repository visibility
+Repository Settings states that the repository is currently private at this recorded checkpoint. Its identity is outside the frame; this historical screen does not establish the visibility or uploaded contents of a later release.
+
+00:09:01.042  HCM-037  Verify preserved dated name history
+Close and reopen the exact employee, then inspect Name History. A Known As row appears effective December sixth, while the original December first Created row remains; the new value is checked next.
+
+00:09:15.875  HCM-038  Verify the saved preferred name
+Open Change Details for the December sixth global-name row. Known As has a blank old value and the saved new value FscrHDL; this independently verifies the HDL update on the existing worker.
+
+00:09:31.083  CHAPTER  Continue the Core HR lifecycle
+Continue with dated personal and employment changes. Review and submission remain separate from saved verification; Manager A and Manager B are labels for existing configured references.
+
+00:09:44.542  HCM-039  Enter the personal email update
+Add a Home Email with a from-date of December seventh. The first-row primary indicator is selected, but the email text is truncated and this entry is still a draft.
+
+00:09:56.667  HCM-040  Record the personal-update submission
+Submit the personal-information request for the same fictional worker. The confirmation acknowledges the request, while email details remain below the viewport; a later fresh reopen is needed to prove the saved address.
+
+00:10:11.708  HCM-041  Verify the final loader counts
+The data set now reports full import and load success: one loaded object, zero failed, and zero pending. These are this data set’s counts, not a count of newly created employees.
+
+00:10:25.583  HCM-042  Choose the department-change date
+From Employment, choose Edit, then Update, and select Assignment Change effective December third. This dialog establishes the date and action; it does not yet prove a saved department change.
+
+00:10:40.125  HCM-044  Review Finance to Accounting
+Review the proposed department change from Finance to Accounting, effective December third. The comparison is visible here, but this is still the review stage; saved persistence is verified after submission.
+
+00:10:54.875  HCM-045  Submit the department change
+Submit the reviewed Assignment Change. Fusion confirms the request was submitted; the department comparison is outside this viewport, and submission alone is not evidence of a completed approval or saved value.
+
+00:11:09.625  HCM-046  Check the four loader processes
+The import, load, and two follow-on processes all show Succeeded. This verifies processing status for the project data set; it does not measure concurrency or replace checking the saved person.
+
+00:11:23.625  HCM-047  Choose the job-change date
+Start another Employment update and select Job Change effective December fourth. This date-and-action dialog does not yet show the new job selection or prove that a job change has been saved.
+
+00:11:36.667  HCM-048  Enter Auditor while retaining Accounting
+Select Auditor for the existing assignment; Accounting and Bangalore remain in their respective fields. This is an edit form, not an independent saved-record check, and the new job code is reviewed separately.
+
+00:11:51.333  HCM-049  Review Analyst to Auditor
+Review Analyst changing to Auditor. The corresponding job codes also change, and the effective date is December fourth; this proposed comparison still needs submission and a later saved-state check.
+
+00:12:05.500  HCM-050  Submit the job change
+Submit the reviewed Job Change for the exact fictional worker. The confirmation records submission, not saved history or completed approval; we verify the resulting job through a fresh search later.
+
+00:12:19.500  HCM-051  Choose the manager-change date
+Choose Manager Change effective December fifth. This dialog sets the action and date only; it neither identifies the selected manager nor proves that a manager change has been saved.
+
+00:12:32.500  HCM-052  Verify the application release
+About This Application identifies Oracle release twenty-six D. The exact build is visible onscreen; the host address is not shown, and this version check does not establish every feature or permission.
+
+00:12:47.167  HCM-054  Review the manager-change context
+Review the Manager Change for the fictional worker, effective December fifth. The actual manager comparison is below the viewport, so this screen does not identify Manager B or establish saved persistence.
+
+00:13:01.958  HCM-055  Submit the manager change
+After selecting the configured manager reference, submit the Manager Change. This confirmation acknowledges request submission only; we next reopen the worker to verify the effective-dated change without publishing real manager identifiers.
+
+00:13:18.375  HCM-056  Search after the employment changes
+Search the exact person number again. One saved result now shows Accounting and Auditor; the status cell is clipped, so complete assignment status is confirmed by the reopened record and readback.
+
+00:13:32.417  HCM-057  Verify reopened Employment
+Reopened Employment records Manager Change effective December fifth. The assignment heading still says Analyst, but it is a retained label; the saved job field and exact-person search confirm Auditor.
+
+00:13:46.458  HCM-058  Verify the assignment history
+Assignment History records Hire on December first, department change on the third, job change on the fourth, and manager change on the fifth. Effective dates describe business history, not the order of recording.
+
+00:14:01.958  HCM-059  Reopen Person for verification
+Person has been reopened for the same worker. This viewport shows identity and address, while communication fields remain below the visible area; this image alone cannot verify the new email.
+
+00:14:15.750  CHAPTER  Termination attempt and actual outcome
+The termination attempt exposes an approval-routing problem. Follow the recorded error, submission, and final failure sequence; this is not a successful termination or an instruction to bypass approvals.
+
+00:14:30.375  HCM-060  Open the existing work relationship
+Open Tasks, then Work Relationship, for the same employee. The India work relationship and December first start date are visible; the Termination action will be chosen from Actions, which is not expanded here.
+
+00:14:46.000  HCM-061  Prepare the termination request
+Prepare Termination with notification and termination dates of December tenth, adding synthetic-test comments. Access timing is After termination; this draft does not prove that employment ended or that user access was revoked.
+
+00:15:02.167  HCM-062  Inspect the approver-preview error
+Expand Approvers on the termination review. Fusion reports a problem displaying history; the route has not been validated, and this checkpoint is still before the termination request is submitted.
+
+00:15:15.875  HCM-063  Read the routing-fault details
+Open the error details. They report a routing fault in the termination approval process, with code three zero zero eight two; this preview error is recorded before the ordinary submission.
+
+00:15:29.375  HCM-064  Distinguish processing from access timing
+The ordinary Submit warning has Immediate processing selected. That controls request processing, not access revocation; the separate user-access setting remains After termination, and confirming this dialog does not guarantee approval or completion.
+
+00:15:47.167  HCM-065  Record termination request submission
+Fusion confirms that the termination request was submitted. This does not prove approval or application; the next check follows the transaction into the console to establish its actual workflow outcome.
+
+00:16:01.333  HCM-068  Verify the failed workflow
+Refresh the worker-filtered Transaction Console. This original browser clip shows Termination Failed and visible employment changes Completed, excluding actor identities; the workflow result, rather than a same-day status search, establishes the failed request.
+
+00:16:19.917  HCM-069  Interpret the same-day status correctly
+Search the exact person as of December tenth, including terminated relationships. The Active prefix alone is insufficient because assignments become inactive the day after the actual termination date.
+
+00:16:33.917  HCM-070  Retain the full-page status checkpoint
+The full-page capture preserves the December tenth search and the Accounting and Auditor values. Status remains truncated; the complete readback and a separate day-after check must be distinguished from what this image shows.
+
+00:16:48.458  HCM-071  Repeat the exact search in a fresh tab
+A fresh normal-width search again includes terminated work relationships. Its status cell remains clipped; this is still the December tenth view, while day-after verification belongs to the separate December eleventh follow-up.
+
+00:17:03.667  HCM-072  Verify the saved email clearly
+Reopen Person and scroll to Communication Methods. The synthetic Home Email and green Primary indicator are fully visible, together with the exact person number; this confirms the saved value without testing email delivery.
+
+00:17:19.417  CHAPTER  Verified results and remaining limitation
+These screenshots verify the hire and updates, but termination remains failed. A separate December eleventh check also found the worker active. No recovery retry, rollback, role grant, or access revocation was verified.

@@ -1,0 +1,1055 @@
+1
+00:00:00,350 --> 00:00:06,985
+Oracle Fusion HCM, Core HR Lifecycle and HDL
+Project. We follow one fictional
+
+2
+00:00:06,985 --> 00:00:13,109
+employee through a saved hire and verified
+updates, then explain the termination
+
+3
+00:00:13,109 --> 00:00:14,130
+workflow failure.
+
+4
+00:00:15,142 --> 00:00:20,379
+After signing in to the DEV1 training
+environment, open Navigator. My Client
+
+5
+00:00:20,379 --> 00:00:26,488
+Groups is visible here; the private host
+address and credentials are not part of
+
+6
+00:00:26,488 --> 00:00:27,361
+this explanation.
+
+7
+00:00:28,392 --> 00:00:33,825
+Expand My Client Groups and locate Data
+Exchange. This narrow menu wraps several
+
+8
+00:00:33,825 --> 00:00:39,675
+labels, so it shows the navigation choice
+without proving that every Core HR task
+
+9
+00:00:39,675 --> 00:00:40,511
+is visible.
+
+10
+00:00:41,517 --> 00:00:46,857
+Open Data Exchange from My Client Groups.
+This frame confirms the page, but the
+
+11
+00:00:46,857 --> 00:00:52,578
+loader links extend beyond the narrow
+viewport; do not read it as an import or
+
+12
+00:00:52,578 --> 00:00:53,341
+load result.
+
+13
+00:00:54,350 --> 00:00:59,426
+Open View Business Objects to inspect the
+loader contract available in this
+
+14
+00:00:59,426 --> 00:01:04,925
+environment. The catalog and search controls
+are visible, but no Worker result or
+
+15
+00:01:04,925 --> 00:01:07,040
+attribute definition is established yet.
+
+16
+00:01:08,058 --> 00:01:13,890
+Enter Worker in the business-object search.
+This frame shows the query, not its
+
+17
+00:01:13,890 --> 00:01:19,272
+result row or rollback capability; the
+action menu and actual downloaded files
+
+18
+00:01:19,272 --> 00:01:20,618
+provide separate evidence.
+
+19
+00:01:21,642 --> 00:01:27,596
+Open the Worker row action menu. It offers a
+metadata template and an overview
+
+20
+00:01:27,596 --> 00:01:32,274
+spreadsheet; the visible menu explains the
+available downloads, but does not
+
+21
+00:01:32,274 --> 00:01:34,826
+itself confirm that either download
+finished.
+
+22
+00:01:35,850 --> 00:01:41,352
+The notice confirms that the overview
+spreadsheet downloaded. That workbook was an
+
+23
+00:01:41,352 --> 00:01:45,937
+empty connected-spreadsheet shell, so
+required loader keys were checked separately
+
+24
+00:01:45,937 --> 00:01:48,229
+in the actual attribute metadata.
+
+25
+00:01:49,267 --> 00:01:55,358
+Create the fictional employee through the
+hire flow. Enter only test data, review
+
+26
+00:01:55,358 --> 00:02:00,513
+configured references, and obtain approval
+for the automatic role requests before
+
+27
+00:02:00,513 --> 00:02:00,981
+submission.
+
+28
+00:02:02,017 --> 00:02:07,546
+From My Client Groups, open New Person and
+select Hire an Employee. This page
+
+29
+00:02:07,546 --> 00:02:12,681
+provides the actual entry point for our
+fictional employee; opening the task has
+
+30
+00:02:12,681 --> 00:02:14,656
+not created a saved worker.
+
+31
+00:02:15,683 --> 00:02:20,363
+The initial identification form shows the
+default hire date and empty identity
+
+32
+00:02:20,363 --> 00:02:25,823
+fields. We will change the date to December
+first; the date displayed at this
+
+33
+00:02:25,823 --> 00:02:28,553
+initial checkpoint is not the final value.
+
+34
+00:02:29,558 --> 00:02:35,641
+Enter the test person number and last name.
+First Name is still blank after the
+
+35
+00:02:35,641 --> 00:02:40,912
+legal-employer layout refresh, so this
+screenshot is not yet evidence of the fully
+
+36
+00:02:40,912 --> 00:02:41,723
+revalidated identity.
+
+37
+00:02:42,725 --> 00:02:48,633
+Re-enter FscrTest as the first name and
+check LifecycleDecTen as the last name.
+
+38
+00:02:48,633 --> 00:02:54,087
+This test uses India and the configured
+Synergy Couriers legal employer; nothing
+
+39
+00:02:54,087 --> 00:02:55,904
+has been submitted yet.
+
+40
+00:02:56,933 --> 00:03:01,754
+Enter the fictional Hyderabad home address
+and resolve Telangana and the postal
+
+41
+00:03:01,754 --> 00:03:06,976
+code. The phone grid is empty; email and
+legislative details are outside this
+
+42
+00:03:06,976 --> 00:03:09,788
+view, and the hire remains a draft.
+
+43
+00:03:10,808 --> 00:03:17,144
+Search the job lookup using the displayed
+code and select its result. JOB049 is
+
+44
+00:03:17,144 --> 00:03:23,028
+visible here, while the Analyst name column
+is offscreen; the assignment value is
+
+45
+00:03:23,028 --> 00:03:23,933
+confirmed separately.
+
+46
+00:03:24,933 --> 00:03:29,976
+Review the automatic requests for Custom
+Employee, Employee, and Next Generation
+
+47
+00:03:29,976 --> 00:03:35,937
+Human Resource Help Desk User. Salary was
+left blank outside this view; submission
+
+48
+00:03:35,937 --> 00:03:40,063
+paused for approval, and requests are not
+verified grants.
+
+49
+00:03:41,100 --> 00:03:46,604
+The hire review identifies the fictional
+worker and the December first hire date.
+
+50
+00:03:46,604 --> 00:03:51,262
+At this captured checkpoint, submission is
+still paused for role-request approval;
+
+51
+00:03:51,262 --> 00:03:54,649
+a review screen does not prove saved
+employment.
+
+52
+00:03:55,683 --> 00:04:01,366
+While hire approval was pending, we checked
+loader metadata in a separate tab. The
+
+53
+00:04:01,366 --> 00:04:06,643
+intended HDL change targets this same person
+only after the hire is saved.
+
+54
+00:04:07,683 --> 00:04:13,143
+Inspect the PersonName attributes. Person
+Number and Name Type identify the user
+
+55
+00:04:13,143 --> 00:04:18,148
+key, while required-field flags are
+contextual; Effective Start Date is
+confirmed
+
+56
+00:04:18,148 --> 00:04:21,333
+in the full metadata beyond this frame.
+
+57
+00:04:22,350 --> 00:04:28,388
+Filter the metadata for KnownAs. It
+identifies Preferred Name as optional text
+and
+
+58
+00:04:28,388 --> 00:04:33,034
+supports our intended update field;
+attribute availability alone does not
+
+59
+00:04:33,034 --> 00:04:36,750
+establish an import, application load, or
+saved change.
+
+60
+00:04:37,767 --> 00:04:43,882
+With the role requests approved, return to
+the reviewed hire. Submit once, then
+
+61
+00:04:43,882 --> 00:04:48,586
+verify persistence through an exact-person
+search and an independent reopen.
+
+62
+00:04:49,600 --> 00:04:55,165
+The user has now explicitly approved the
+three automatic role requests and hire
+
+63
+00:04:55,165 --> 00:05:00,301
+submission. Recheck the same fictional
+identity on Review; the approval came from
+
+64
+00:05:00,301 --> 00:05:02,870
+the user decision, not this screenshot.
+
+65
+00:05:03,892 --> 00:05:09,126
+Choose Submit on the approved review. Fusion
+asks whether to submit the request;
+
+66
+00:05:09,126 --> 00:05:13,958
+confirming this warning continues the
+authorized action, but it is not yet
+
+67
+00:05:13,958 --> 00:05:15,971
+evidence of a saved employee.
+
+68
+00:05:16,975 --> 00:05:22,189
+Fusion confirms that the hire request was
+submitted. This establishes submission
+
+69
+00:05:22,189 --> 00:05:27,877
+only; it does not prove employee
+persistence, workflow completion, or actual
+role
+
+70
+00:05:27,877 --> 00:05:31,670
+provisioning, so we verify the saved person
+next.
+
+71
+00:05:32,683 --> 00:05:38,219
+Search Person Management using the exact
+test person number. One result shows
+
+72
+00:05:38,219 --> 00:05:42,832
+Finance, Bangalore, and Analyst; clipped
+result cells require the reopened
+
+73
+00:05:42,832 --> 00:05:46,523
+employment record to confirm complete keys
+and status.
+
+74
+00:05:47,558 --> 00:05:53,599
+Open that exact search result. Saved
+Employment verifies the India legal
+employer,
+
+75
+00:05:53,599 --> 00:05:59,136
+December first hire date, assignment number,
+business unit, and Active Payroll
+
+76
+00:05:59,136 --> 00:06:03,163
+Eligible status; this independently
+establishes the saved hire.
+
+77
+00:06:04,183 --> 00:06:09,956
+Open Tasks, then Person, for the saved
+fictional worker. The current view shows
+
+78
+00:06:09,956 --> 00:06:15,284
+the name and address before the HDL update;
+communication fields below the
+
+79
+00:06:15,284 --> 00:06:17,948
+viewport are not visually verified here.
+
+80
+00:06:18,975 --> 00:06:24,396
+Open Name History before changing the
+preferred name. One Created row is effective
+
+81
+00:06:24,396 --> 00:06:28,983
+December first; preserving this baseline
+lets us distinguish the later dated
+
+82
+00:06:28,983 --> 00:06:32,320
+update from a second employee or recreated
+name.
+
+83
+00:06:33,350 --> 00:06:40,119
+The prepared archive contains one Worker dot
+dat file. Its merge updates only the
+
+84
+00:06:40,119 --> 00:06:45,921
+existing global name’s KnownAs value to
+FscrHDL, effective December sixth; it does
+
+85
+00:06:45,921 --> 00:06:47,855
+not create another employee.
+
+86
+00:06:48,892 --> 00:06:54,187
+Return to Data Exchange to begin the loader
+workflow. This transition shows the
+
+87
+00:06:54,187 --> 00:07:00,297
+HCM Data Loader area, while Import and Load
+Data is outside the viewport; it is
+
+88
+00:07:00,297 --> 00:07:01,926
+not a processing result.
+
+89
+00:07:02,933 --> 00:07:09,011
+While the import runs, prepare the project
+repository. Private is selected at this
+
+90
+00:07:09,011 --> 00:07:14,153
+historical creation checkpoint; the owner
+and repository name are offscreen, and
+
+91
+00:07:14,153 --> 00:07:17,893
+this does not establish the current release
+visibility.
+
+92
+00:07:18,933 --> 00:07:24,043
+Refresh the project data set after staging.
+Import is successful with one file
+
+93
+00:07:24,043 --> 00:07:29,939
+line and zero failed lines, but the single
+pending object has not been loaded into
+
+94
+00:07:29,939 --> 00:07:31,118
+the application yet.
+
+95
+00:07:32,142 --> 00:07:37,433
+Open Review Progress. One file line was
+imported successfully, with none failed;
+
+96
+00:07:37,433 --> 00:07:43,606
+Loaded Objects is still Not processed, so
+its pending object count must not be
+
+97
+00:07:43,606 --> 00:07:46,251
+reported as a saved application update.
+
+98
+00:07:47,267 --> 00:07:53,205
+Open the imported object and check its
+concatenated user key. The staged Person
+
+99
+00:07:53,205 --> 00:07:58,687
+Name belongs to the same fictional employee
+and GLOBAL name type; successful
+
+100
+00:07:58,687 --> 00:08:00,971
+import still precedes application-load
+verification.
+
+101
+00:08:01,975 --> 00:08:07,773
+Open Load Business Object for this verified
+data set. All refers to the objects
+
+102
+00:08:07,773 --> 00:08:13,158
+inside this single data set; the displayed
+thread setting does not prove actual
+
+103
+00:08:13,158 --> 00:08:14,814
+parallel processing or completion.
+
+104
+00:08:15,850 --> 00:08:21,678
+After checking the staged keys, submit the
+load. The remaining key panel shows
+
+105
+00:08:21,678 --> 00:08:26,610
+GLOBAL and a clipped person-number cell; the
+submission event is recorded
+
+106
+00:08:26,610 --> 00:08:29,300
+separately, and completion still needs
+verification.
+
+107
+00:08:30,308 --> 00:08:35,539
+Refresh the intended Person Name object
+after processing. Its full readback
+
+108
+00:08:35,539 --> 00:08:41,244
+reports load success, although the visible
+cell is clipped; the next saved-history
+
+109
+00:08:41,244 --> 00:08:44,573
+checks establish the actual business value
+independently.
+
+110
+00:08:45,600 --> 00:08:50,385
+Repository Settings states that the
+repository is currently private at this
+
+111
+00:08:50,385 --> 00:08:55,170
+recorded checkpoint. Its identity is outside
+the frame; this historical screen
+
+112
+00:08:55,170 --> 00:09:00,390
+does not establish the visibility or
+uploaded contents of a later release.
+
+113
+00:09:01,392 --> 00:09:07,429
+Close and reopen the exact employee, then
+inspect Name History. A Known As row
+
+114
+00:09:07,429 --> 00:09:12,173
+appears effective December sixth, while the
+original December first Created row
+
+115
+00:09:12,173 --> 00:09:15,191
+remains; the new value is checked next.
+
+116
+00:09:16,225 --> 00:09:22,424
+Open Change Details for the December sixth
+global-name row. Known As has a blank
+
+117
+00:09:22,424 --> 00:09:28,181
+old value and the saved new value FscrHDL;
+this independently verifies the HDL
+
+118
+00:09:28,181 --> 00:09:30,394
+update on the existing worker.
+
+119
+00:09:31,433 --> 00:09:36,694
+Continue with dated personal and employment
+changes. Review and submission remain
+
+120
+00:09:36,694 --> 00:09:42,911
+separate from saved verification; Manager A
+and Manager B are labels for existing
+
+121
+00:09:42,911 --> 00:09:43,868
+configured references.
+
+122
+00:09:44,892 --> 00:09:49,872
+Add a Home Email with a from-date of
+December seventh. The first-row primary
+
+123
+00:09:49,872 --> 00:09:55,618
+indicator is selected, but the email text is
+truncated and this entry is still a
+
+124
+00:09:55,618 --> 00:09:56,001
+draft.
+
+125
+00:09:57,017 --> 00:10:01,399
+Submit the personal-information request for
+the same fictional worker. The
+
+126
+00:10:01,399 --> 00:10:05,782
+confirmation acknowledges the request, while
+email details remain below the
+
+127
+00:10:05,782 --> 00:10:11,041
+viewport; a later fresh reopen is needed to
+prove the saved address.
+
+128
+00:10:12,058 --> 00:10:17,866
+The data set now reports full import and
+load success: one loaded object, zero
+
+129
+00:10:17,866 --> 00:10:24,088
+failed, and zero pending. These are this
+data set’s counts, not a count of newly
+
+130
+00:10:24,088 --> 00:10:24,918
+created employees.
+
+131
+00:10:25,933 --> 00:10:31,056
+From Employment, choose Edit, then Update,
+and select Assignment Change effective
+
+132
+00:10:31,056 --> 00:10:37,575
+December third. This dialog establishes the
+date and action; it does not yet prove
+
+133
+00:10:37,575 --> 00:10:39,438
+a saved department change.
+
+134
+00:10:40,475 --> 00:10:45,052
+Review the proposed department change from
+Finance to Accounting, effective
+
+135
+00:10:45,052 --> 00:10:51,001
+December third. The comparison is visible
+here, but this is still the review
+
+136
+00:10:51,001 --> 00:10:54,204
+stage; saved persistence is verified after
+submission.
+
+137
+00:10:55,225 --> 00:11:00,100
+Submit the reviewed Assignment Change.
+Fusion confirms the request was submitted;
+
+138
+00:11:00,100 --> 00:11:05,419
+the department comparison is outside this
+viewport, and submission alone is not
+
+139
+00:11:05,419 --> 00:11:08,964
+evidence of a completed approval or saved
+value.
+
+140
+00:11:09,975 --> 00:11:15,159
+The import, load, and two follow-on
+processes all show Succeeded. This verifies
+
+141
+00:11:15,159 --> 00:11:20,775
+processing status for the project data set;
+it does not measure concurrency or
+
+142
+00:11:20,775 --> 00:11:22,935
+replace checking the saved person.
+
+143
+00:11:23,975 --> 00:11:28,235
+Start another Employment update and select
+Job Change effective December fourth.
+
+144
+00:11:28,235 --> 00:11:33,656
+This date-and-action dialog does not yet
+show the new job selection or prove that
+
+145
+00:11:33,656 --> 00:11:35,980
+a job change has been saved.
+
+146
+00:11:37,017 --> 00:11:41,707
+Select Auditor for the existing assignment;
+Accounting and Bangalore remain in
+
+147
+00:11:41,707 --> 00:11:46,824
+their respective fields. This is an edit
+form, not an independent saved-record
+
+148
+00:11:46,824 --> 00:11:50,661
+check, and the new job code is reviewed
+separately.
+
+149
+00:11:51,683 --> 00:11:57,116
+Review Analyst changing to Auditor. The
+corresponding job codes also change, and
+
+150
+00:11:57,116 --> 00:12:02,096
+the effective date is December fourth; this
+proposed comparison still needs
+
+151
+00:12:02,096 --> 00:12:04,813
+submission and a later saved-state check.
+
+152
+00:12:05,850 --> 00:12:11,038
+Submit the reviewed Job Change for the exact
+fictional worker. The confirmation
+
+153
+00:12:11,038 --> 00:12:15,793
+records submission, not saved history or
+completed approval; we verify the
+
+154
+00:12:15,793 --> 00:12:18,820
+resulting job through a fresh search later.
+
+155
+00:12:19,850 --> 00:12:24,801
+Choose Manager Change effective December
+fifth. This dialog sets the action and
+
+156
+00:12:24,801 --> 00:12:30,164
+date only; it neither identifies the
+selected manager nor proves that a manager
+
+157
+00:12:30,164 --> 00:12:31,814
+change has been saved.
+
+158
+00:12:32,850 --> 00:12:38,128
+About This Application identifies Oracle
+release twenty-six D. The exact build is
+
+159
+00:12:38,128 --> 00:12:44,285
+visible onscreen; the host address is not
+shown, and this version check does not
+
+160
+00:12:44,285 --> 00:12:46,484
+establish every feature or permission.
+
+161
+00:12:47,517 --> 00:12:52,851
+Review the Manager Change for the fictional
+worker, effective December fifth. The
+
+162
+00:12:52,851 --> 00:12:58,629
+actual manager comparison is below the
+viewport, so this screen does not identify
+
+163
+00:12:58,629 --> 00:13:01,296
+Manager B or establish saved persistence.
+
+164
+00:13:02,308 --> 00:13:07,769
+After selecting the configured manager
+reference, submit the Manager Change. This
+
+165
+00:13:07,769 --> 00:13:13,230
+confirmation acknowledges request submission
+only; we next reopen the worker to
+
+166
+00:13:13,230 --> 00:13:17,698
+verify the effective-dated change without
+publishing real manager identifiers.
+
+167
+00:13:18,725 --> 00:13:24,181
+Search the exact person number again. One
+saved result now shows Accounting and
+
+168
+00:13:24,181 --> 00:13:29,636
+Auditor; the status cell is clipped, so
+complete assignment status is confirmed by
+
+169
+00:13:29,636 --> 00:13:31,734
+the reopened record and readback.
+
+170
+00:13:32,767 --> 00:13:36,812
+Reopened Employment records Manager Change
+effective December fifth. The
+
+171
+00:13:36,812 --> 00:13:43,104
+assignment heading still says Analyst, but
+it is a retained label; the saved job
+
+172
+00:13:43,104 --> 00:13:45,801
+field and exact-person search confirm
+Auditor.
+
+173
+00:13:46,808 --> 00:13:52,074
+Assignment History records Hire on December
+first, department change on the third,
+
+174
+00:13:52,074 --> 00:13:57,778
+job change on the fourth, and manager change
+on the fifth. Effective dates
+
+175
+00:13:57,778 --> 00:14:01,288
+describe business history, not the order of
+recording.
+
+176
+00:14:02,308 --> 00:14:07,846
+Person has been reopened for the same
+worker. This viewport shows identity and
+
+177
+00:14:07,846 --> 00:14:12,532
+address, while communication fields remain
+below the visible area; this image
+
+178
+00:14:12,532 --> 00:14:15,088
+alone cannot verify the new email.
+
+179
+00:14:16,100 --> 00:14:20,961
+The termination attempt exposes an
+approval-routing problem. Follow the
+recorded
+
+180
+00:14:20,961 --> 00:14:26,307
+error, submission, and final failure
+sequence; this is not a successful
+
+181
+00:14:26,307 --> 00:14:29,709
+termination or an instruction to bypass
+approvals.
+
+182
+00:14:30,725 --> 00:14:36,039
+Open Tasks, then Work Relationship, for the
+same employee. The India work
+
+183
+00:14:36,039 --> 00:14:40,911
+relationship and December first start date
+are visible; the Termination action
+
+184
+00:14:40,911 --> 00:14:45,339
+will be chosen from Actions, which is not
+expanded here.
+
+185
+00:14:46,350 --> 00:14:51,080
+Prepare Termination with notification and
+termination dates of December tenth,
+
+186
+00:14:51,080 --> 00:14:55,809
+adding synthetic-test comments. Access
+timing is After termination; this draft
+
+187
+00:14:55,809 --> 00:15:01,484
+does not prove that employment ended or that
+user access was revoked.
+
+188
+00:15:02,517 --> 00:15:07,326
+Expand Approvers on the termination review.
+Fusion reports a problem displaying
+
+189
+00:15:07,326 --> 00:15:13,447
+history; the route has not been validated,
+and this checkpoint is still before the
+
+190
+00:15:13,447 --> 00:15:15,196
+termination request is submitted.
+
+191
+00:15:16,225 --> 00:15:21,628
+Open the error details. They report a
+routing fault in the termination approval
+
+192
+00:15:21,628 --> 00:15:27,032
+process, with code three zero zero eight
+two; this preview error is recorded
+
+193
+00:15:27,032 --> 00:15:28,694
+before the ordinary submission.
+
+194
+00:15:29,725 --> 00:15:34,972
+The ordinary Submit warning has Immediate
+processing selected. That controls
+
+195
+00:15:34,972 --> 00:15:39,694
+request processing, not access revocation;
+the separate user-access setting
+
+196
+00:15:39,694 --> 00:15:45,465
+remains After termination, and confirming
+this dialog does not guarantee approval
+
+197
+00:15:45,465 --> 00:15:46,514
+or completion.
+
+198
+00:15:47,517 --> 00:15:52,770
+Fusion confirms that the termination request
+was submitted. This does not prove
+
+199
+00:15:52,770 --> 00:15:58,024
+approval or application; the next check
+follows the transaction into the console
+
+200
+00:15:58,024 --> 00:16:00,651
+to establish its actual workflow outcome.
+
+201
+00:16:01,683 --> 00:16:07,010
+Refresh the worker-filtered Transaction
+Console. This original browser clip shows
+
+202
+00:16:07,010 --> 00:16:11,805
+Termination Failed and visible employment
+changes Completed, excluding actor
+
+203
+00:16:11,805 --> 00:16:17,665
+identities; the workflow result, rather than
+a same-day status search, establishes
+
+204
+00:16:17,665 --> 00:16:19,263
+the failed request.
+
+205
+00:16:20,267 --> 00:16:25,368
+Search the exact person as of December
+tenth, including terminated relationships.
+
+206
+00:16:25,368 --> 00:16:30,469
+The Active prefix alone is insufficient
+because assignments become inactive the
+
+207
+00:16:30,469 --> 00:16:33,251
+day after the actual termination date.
+
+208
+00:16:34,267 --> 00:16:39,186
+The full-page capture preserves the December
+tenth search and the Accounting and
+
+209
+00:16:39,186 --> 00:16:43,696
+Auditor values. Status remains truncated;
+the complete readback and a separate
+
+210
+00:16:43,696 --> 00:16:47,796
+day-after check must be distinguished from
+what this image shows.
+
+211
+00:16:48,808 --> 00:16:53,387
+A fresh normal-width search again includes
+terminated work relationships. Its
+
+212
+00:16:53,387 --> 00:16:58,882
+status cell remains clipped; this is still
+the December tenth view, while
+
+213
+00:16:58,882 --> 00:17:03,003
+day-after verification belongs to the
+separate December eleventh follow-up.
+
+214
+00:17:04,017 --> 00:17:09,366
+Reopen Person and scroll to Communication
+Methods. The synthetic Home Email and
+
+215
+00:17:09,366 --> 00:17:14,714
+green Primary indicator are fully visible,
+together with the exact person number;
+
+216
+00:17:14,714 --> 00:17:18,726
+this confirms the saved value without
+testing email delivery.
+
+217
+00:17:19,767 --> 00:17:26,096
+These screenshots verify the hire and
+updates, but termination remains failed. A
+
+218
+00:17:26,096 --> 00:17:32,426
+separate December eleventh check also found
+the worker active. No recovery retry,
+
+219
+00:17:32,426 --> 00:17:36,646
+rollback, role grant, or access revocation
+was verified.
