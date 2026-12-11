@@ -4,6 +4,17 @@ A practical Core HR and HCM Data Loader demonstration using one fictional employ
 
 **Recorded outcome:** the hire, personal and employment changes, and same-worker HDL update were saved and verified. **Termination failed in approval processing and remains unresolved.**
 
+## Full 4K video with voice and captions
+
+**[Download the full 4K narrated MP4](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/releases/download/v2026.12.11-4k/HCM_DEV1_Project_Full_4K_Narrated_Captions.mp4)** — **17 minutes 37 seconds**, English voice, burned-in English captions, **65 captured steps** and **8 chapter bookmarks**.
+
+Download the MP4 and open it in a media player, then use full screen for detail. The existing lower-resolution Oracle UI captures are upscaled; the project titles, layout and captions are rendered at 3840 × 2160. This is a narrated screenshot presentation, not a new native-4K screen recording.
+
+- [SRT subtitles](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/releases/download/v2026.12.11-4k/HCM_DEV1_Full_4K_Captions.srt) and [VTT captions](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/releases/download/v2026.12.11-4k/HCM_DEV1_Full_4K_Captions.vtt)
+- [Full transcript](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/releases/download/v2026.12.11-4k/HCM_DEV1_Full_4K_Transcript.txt)
+- [4K release manifest](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/releases/download/v2026.12.11-4k/4K_RELEASE_MANIFEST.json) and [SHA-256 checksums](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/releases/download/v2026.12.11-4k/SHA256SUMS_4K.txt)
+- [Release page and all download files](https://github.com/Ramshettisiddeswara/oracle-fusion-hcm-dev1-project/releases/tag/v2026.12.11-4k)
+
 ## Watch the narrated project
 
 These chapter videos are uploaded to GitHub and play here. Click **Play**, turn on the **speaker** if muted, and use **full screen** for detail. Total running time: **17 minutes 37 seconds**.
